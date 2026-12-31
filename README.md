@@ -1,29 +1,89 @@
 # EVIDA
-
-### Demonstrate skills. Build credibility. Become internship-ready.
+# EVIDA
+### Demonstrate Skills. Build Credibility. Become Internship-Ready.
 
 ## About the Project
 
-EVIDA is a student-focused platform designed to help students demonstrate their practical abilities rather than simply listing skills and certificates.
+EVIDA is a student-focused platform designed to help students showcase their skills, education and practical projects through a structured digital profile.
 
-## Problem
+The platform aims to bridge the gap between academic learning and industry expectations by encouraging students to demonstrate their abilities through practical work.
 
-Students often struggle to understand whether their academic knowledge meets industry expectations and how to demonstrate their practical capabilities to employers.
+## Problem Statement
 
-## Our Goal
+Students often possess academic knowledge and certificates but struggle to present their practical abilities effectively when applying for internships and entry-level opportunities.
 
-Build a platform that helps students:
+EVIDA aims to provide a structured space where students can organise and showcase their skills and projects.
 
-- Demonstrate practical skills.
-- Showcase real-world projects.
-- Identify skill gaps.
-- Understand internship requirements.
-- Track their progress.
+## Key Features
+
+- Create and save student profiles.
+- Add educational information and technical skills.
+- Showcase project information.
+- Store profile data in a MySQL database.
+- Retrieve and display saved profiles.
+- Connect frontend functionality with a Python backend.
 
 ## Technology Stack
 
-To be decided as development progresses.
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+
+**Backend**
+- Python
+- Flask
+
+**Database**
+- MySQL
+
+**Development Tools**
+- Visual Studio Code
+- Git
+- GitHub
+
+## Project Structure
+
+```text
+EVIDA/
+│
+├── Frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── Backend/
+│   └── Backend files
+│
+├── README.md
+└── .gitignore
+```
 
 ## Project Status
 
-Planning and initial development.
+Initial working version completed.
+
+The frontend, backend and database integration are implemented. Further improvements and feature development are planned.
+
+## Learning Outcomes
+
+Through this project, I explored:
+
+- Frontend development.
+- Backend development using Flask.
+- Database connectivity and CRUD operations.
+- API integration.
+- Git and GitHub version control.
+- Full-stack application development.
+
+## Author
+
+Nishtha
+
+BCA Student | Aspiring Software Developer
+
+GitHub: https://github.com/nishtha-codes
+
+---
+
+EVIDA — Building skills into opportunities.
