@@ -1,5 +1,4 @@
 # EVIDA
-# EVIDA
 ### Demonstrate Skills. Build Credibility. Become Internship-Ready.
 
 ## About the Project
