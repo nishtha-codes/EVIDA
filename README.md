@@ -1,6 +1,10 @@
 # EVIDA
 ### Demonstrate Skills. Build Credibility. Become Internship-Ready.
 
+##Project Preview
+## Project Preview
+
+![EVIDA Dashboard](dashboard.png)
 ## About the Project
 
 EVIDA is a student-focused platform designed to help students showcase their skills, education and practical projects through a structured digital profile.
